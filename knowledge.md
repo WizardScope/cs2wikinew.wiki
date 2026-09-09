@@ -1,6 +1,6 @@
 # Знания и решения
 
-[На главную](README.md) | [Источники](sources.md) | [Проверка](review.md)
+[На главную](https://github.com/WizardScope/cs2wikinew/wiki) | [Источники](https://github.com/WizardScope/cs2wikinew/wiki/sources) | [Проверка](https://github.com/WizardScope/cs2wikinew/wiki/review)
 
 # K1. Дымовая граната как способ ограничить обзор защитников
 
