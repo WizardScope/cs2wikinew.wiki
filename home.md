@@ -24,9 +24,9 @@
 
 ## Разделы
 
-- [Правила и источники](https://github.com/WizardScope/cs2wikinew/wiki/knowledge)
-- [Знания и решения](https://github.com/WizardScope/cs2wikinew/wiki/review)
-- [Проверка и изменения](https://github.com/WizardScope/cs2wikinew/wiki/sources)
+- [Правила и источники](knowledge)
+- [Знания и решения](review)
+- [Проверка и изменения](sources)
 
 ## Содержание знаний
 
