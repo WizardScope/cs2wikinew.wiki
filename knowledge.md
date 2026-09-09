@@ -52,7 +52,8 @@
 ## Ситуация
 
 Команда собирается выходить на A. Перед игроком стоит выбор: сначала использовать smoke или flashbang.
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/e9f42172-9d2a-4b6d-b889-75bbdd908a9b" />
+<img width="758" height="758" alt="image" src="https://github.com/user-attachments/assets/d07c14bf-dac6-4eb4-9347-0a539224e2f2" />
+
 
 
 ## Решение
