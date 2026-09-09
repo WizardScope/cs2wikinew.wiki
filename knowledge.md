@@ -6,6 +6,7 @@
 
 ## Ситуация
 Команда террористов готовится выйти на точку A Mirage через A Ramp и/или Palace. Защитники могут контролировать открытые направления стрельбы.
+<img width="1200" height="670" alt="image" src="https://github.com/user-attachments/assets/8c5b9620-bbe3-43b0-9084-9881fa42dc86" />
 
 ## Решение
 
