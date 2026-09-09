@@ -1,6 +1,6 @@
 # Правила и источники
 
-[На главную](README.md)
+[На главную](https://github.com/WizardScope/cs2wikinew/wiki)
 
 ## 1. Правила и условия применения
 
