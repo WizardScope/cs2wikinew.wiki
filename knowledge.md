@@ -97,6 +97,8 @@ Smoke изменяет доступность линии обзора на бо�
 ---
 
 # K3. Типичная ошибка: ослепление собственного игрока
+<img width="527" height="480" alt="image" src="https://github.com/user-attachments/assets/0d973928-6b9b-4d19-9329-e18c291667a6" />
+
 
 ## Ситуация
 
